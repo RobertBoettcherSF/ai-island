@@ -2,15 +2,15 @@
 
 A small island world in Plain Ada. An AI agent plays it by running the `island` command. A person can play the same world in the browser. The program does not bundle a model or a key.
 
+**Play it live:** https://robertboettchersf.github.io/ai-island/
+
 The island is deterministic. The same commands always do the same thing. It is an independent toy, with ideas inspired by [arXiv 2610.07130](https://arxiv.org/abs/2610.07130) ("Is this machine playing?"). That is not an endorsement.
 
 This version was written with an AI coding assistant, following a Plain Ada style so a later SPARK proof does not need a rewrite. There is no proof in this version.
 
 ## Play in the browser
 
-After this is on `main`, the page is [https://robertboettchersf.github.io/ai-island/](https://robertboettchersf.github.io/ai-island/).
-
-A commit-pinned copy is `https://raw.githack.com/RobertBoettcherSF/ai-island/<commit>/docs/index.html`.
+The page is [https://robertboettchersf.github.io/ai-island/](https://robertboettchersf.github.io/ai-island/).
 
 The page shows the status line, the map, the legends, the info box, the chart, the two seeds, and the buttons. Drag to pan and scroll to zoom. Click a creature or a home. The chart has one line per group, and a small mark when a trade or a migrant is recorded. Rivers, trails, roads, and markets are drawn on the map. **Play**, **Pause**, and **1x / 10x / 100x** run the built-in brains. **Auto** starts a run and becomes **Stop**. Stop downloads `ai-island-run.json`, which adds thirst, meetings, trail length, road length, markets, and trades at each market. **Debug** opens the command line and the log. The F9 key downloads the short report. **Sound on** plays a short click. The page follows the reduced-motion setting. The language is English (`en-GB`) only in this version.
 
